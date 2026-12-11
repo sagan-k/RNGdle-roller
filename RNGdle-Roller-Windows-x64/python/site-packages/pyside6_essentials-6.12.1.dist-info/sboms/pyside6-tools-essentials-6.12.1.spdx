@@ -1,0 +1,853 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: pyside6-tools-essentials-6.12.1
+DocumentNamespace: https://qt.io/spdxdocs/pyside6-tools-essentials-6.12.1-host-windows-amd64-target-windows-msvc-amd64-de696cb1-7ff0-5bea-a3c0-5fb6716ea544
+Creator: Organization: QtGroup
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 4.3.2, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2026-11-27T09:18:31Z
+
+PackageName: pyside6-tools-essentials
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-7059ca701612
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/QtGroup/pyside6-tools-essentials@6.12.1
+PackageVersion: 6.12.1
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/QtGroup/pyside6-tools-essentials@6.12.1
+PackageSupplier: Organization: QtGroup
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: 2026 QtGroup
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 4.3.2 with Release configuration for Windows (AMD64)</text>
+FilesAnalyzed: false
+BuiltDate: 2026-11-27T09:18:31Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-pyside6-tools-essentials-7059ca701612
+Relationship: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-7059ca701612 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-essentials-7059ca701612
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-essentials-7059ca701612 is built using CMake version 4.3.2</text>
+Relationship: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-generator-Ninja-7059ca701612 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-essentials-7059ca701612
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-essentials-7059ca701612 is built using generator CMAKE_GENERATOR: 'Ninja' and CMAKE_MAKE_PROGRAM: 'ninja.exe' version '1.10.2'</text>
+Relationship: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Compiler-MSVC-7059ca701612 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-essentials-7059ca701612
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-essentials-7059ca701612 is built by compiler: 'MSVC' version: '19.44.35227.0' frontend variant: 'MSVC'</text>
+Relationship: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Linker-MSVC-7059ca701612 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-essentials-7059ca701612
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-essentials-7059ca701612 is built by linker 'MSVC' version '14.44.35227.0' frontend variant: 'MSVC'</text>
+
+PackageName: CMake
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-7059ca701612
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 4.3.2
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-essentialsSbomBuildToolCMake
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CMake generator Ninja
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-generator-Ninja-7059ca701612
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 1.10.2
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-essentialsSbomBuildToolCMakeGenerator
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Compiler MSVC
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Compiler-MSVC-7059ca701612
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 19.44.35227.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSummary: <text>The compiler as identified by CMake, running on 'Windows' (AMD64)</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-essentialsSbomBuildToolCompiler
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Linker MSVC
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Linker-MSVC-7059ca701612
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 14.44.35227.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-essentialsSbomBuildToolLinker
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CPython interpreter
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CPython-interpreter-7059ca701612
+PackageDownloadLocation: NOASSERTION
+PackageVersion: unknown
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: PSF-2.0
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-essentialsSbomBuildToolPython
+</text>
+FilesAnalyzed: false
+Relationship: SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CPython-interpreter-7059ca701612 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-essentials-7059ca701612
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-essentials-7059ca701612 is built using Python interpreter: 'CPython'</text>
+
+PackageName: PySideToolsScripts
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: QtGroup
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/pyside6-essentials?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsScripts
+ExternalRef: PACKAGE-MANAGER purl pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsScripts
+ExternalRef: PACKAGE-MANAGER purl pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsScripts
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/qt_for_python/qt_for_python-PySideToolsScripts?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsScripts
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: PySideToolsScripts
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: 11d7e09485a316ccca224b75b7185502f2e5e46d
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-pyside6-tools-essentials-7059ca701612 CONTAINS SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612
+
+FileName: ./bin/pyside_tool.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-pyside-tool-py-a77cf1ceeee0-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 58488bc96d95b18a80ee7883de0d37620c3a4062
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-pyside-tool-py-a77cf1ceeee0-7059ca701612
+
+FileName: ./bin/metaobjectdump.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-metaobjectdump-py-3a4f380f2507-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: e56732621cdb141b6d0a75ac42340034a673dda8
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-metaobjectdump-py-3a4f380f2507-7059ca701612
+
+FileName: ./bin/project.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-project-py-2626adec83a7-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: e187a46d1058f56c9cb2c8406450422cdf7c7baf
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-project-py-2626adec83a7-7059ca701612
+
+FileName: ./bin/qml.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-qml-py-e61c52f1036e-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: b111bb6c25adbbbd6aeb1d8944861d192488c886
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-qml-py-e61c52f1036e-7059ca701612
+
+FileName: ./bin/qtpy2cpp.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-qtpy2cpp-py-f1ceae8f365d-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 9bec65f49859de9cd6426186b2fb7006929af520
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-qtpy2cpp-py-f1ceae8f365d-7059ca701612
+
+FileName: ./bin/deploy.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-deploy-py-1988d4fed100-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 0d1472d6ff5f656854ee0cfccba60dcdb78a5880
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-deploy-py-1988d4fed100-7059ca701612
+
+FileName: ./bin/android_deploy.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-android-deploy-py-c134a6b02f7c-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 782bf4828074a758a316b927180c231b35adb367
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-android-deploy-py-c134a6b02f7c-7059ca701612
+
+FileName: ./bin/requirements-android.txt
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-requirements-android-txt-5bda793af219-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 58abfa184c342af298a1590ad9023bd0ae9cf7fd
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-requirements-android-txt-5bda793af219-7059ca701612
+
+FileName: ./bin/ios_deploy.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-ios-deploy-py-4f6bb1037429-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 0788e9accb084bc0524dd52d2b5ad71031bcc98c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-ios-deploy-py-4f6bb1037429-7059ca701612
+
+FileName: ./bin/requirements-ios.txt
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-requirements-ios-txt-010a8effba9b-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 6aed05496e89dec91dea7bff5e02daf977ab3310
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-requirements-ios-txt-010a8effba9b-7059ca701612
+
+FileName: ./bin/qtpy2cpp_lib/astdump.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-astdump-py-955318d6da48-7059ca701612
+FileType: SOURCE
+FileChecksum: SHA1: 833ffac4d7c959cd90962399a19aa0c11da42320
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-astdump-py-955318d6da48-7059ca701612
+
+FileName: ./bin/qtpy2cpp_lib/formatter.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-formatter-py-7a98cde87b3a-7059ca701612
+FileType: SOURCE
+FileChecksum: SHA1: f54b4fe733a7e6bc77fd145ddc276b7b95a51d5f
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-formatter-py-7a98cde87b3a-7059ca701612
+
+FileName: ./bin/qtpy2cpp_lib/nodedump.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-nodedump-py-e77c8fb8c150-7059ca701612
+FileType: SOURCE
+FileChecksum: SHA1: e2f39249d8e5b2d887f2fe7528b02d129ff8fec8
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-nodedump-py-e77c8fb8c150-7059ca701612
+
+FileName: ./bin/qtpy2cpp_lib/qt.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-qt-py-7a74e704c924-7059ca701612
+FileType: SOURCE
+FileChecksum: SHA1: c6b26f3bb97e7e28d308d138d3d9ac3362678a89
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-qt-py-7a74e704c924-7059ca701612
+
+FileName: ./bin/qtpy2cpp_lib/tests/test_qtpy2cpp.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-test-qtpy2cpp-py-50b744a59232-7059ca701612
+FileType: SOURCE
+FileChecksum: SHA1: 9fb3ae75cd758fa4589e64b4644cd7dd28904c46
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-test-qtpy2cpp-py-50b744a59232-7059ca701612
+
+FileName: ./bin/qtpy2cpp_lib/tokenizer.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-tokenizer-py-31bfb97fb48c-7059ca701612
+FileType: SOURCE
+FileChecksum: SHA1: 5f57efab134ac2883ed98be93e11293bea1bd7e6
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-tokenizer-py-31bfb97fb48c-7059ca701612
+
+FileName: ./bin/qtpy2cpp_lib/visitor.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-visitor-py-312468a70d09-7059ca701612
+FileType: SOURCE
+FileChecksum: SHA1: 08b7fd9a377189fc792aa4617b01655b739ce4fe
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-visitor-py-312468a70d09-7059ca701612
+
+FileName: ./bin/deploy_lib/android/android_utilities.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-android-utilities-py-97eaf81cf20b-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 6da990b5f6cdcde0e794bd7de5b20656af814896
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-android-utilities-py-97eaf81cf20b-7059ca701612
+
+FileName: ./bin/deploy_lib/ios/python_xcframework.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsScripts-python-xcframework-py-78fd1cb96e41-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 83fed7179a51835a470311bb1a6ef757ff5e2b55
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsScripts-python-xcframework-py-78fd1cb96e41-7059ca701612
+
+PackageName: PySideToolsQtEssentialsTools
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612
+PackageDownloadLocation: NOASSERTION
+PackageVersion: unknown
+PackageSupplier: Organization: QtGroup
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: PySideToolsQtEssentialsTools
+</text>
+PackageVerificationCode: f10135cbb6be24b358d634144a093ec27f57f6be
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-pyside6-tools-essentials-7059ca701612 CONTAINS SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612
+
+FileName: ./bin/uic.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-uic-exe-9f7f5ee3c6e1-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 2069276a27f70347b9a18562064c8f2e9adb4ac7
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-uic-exe-9f7f5ee3c6e1-7059ca701612
+
+FileName: ./bin/rcc.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-rcc-exe-421a8f4f9fcb-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: da2d9a7fc361a263c0b2bf19b23e6da0f245ee01
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-rcc-exe-421a8f4f9fcb-7059ca701612
+
+FileName: ./bin/qmltyperegistrar.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmltyperegistrar-exe-aa022d3cd99f-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 21a33c8225cdde1e7b7931af213cd2bd6e018fd3
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmltyperegistrar-exe-aa022d3cd99f-7059ca701612
+
+FileName: ./bin/qmlimportscanner.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlimportscanner-exe-51b7b9578e84-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: b49ff314b667512a3b7f57078fa6c85af03db760
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlimportscanner-exe-51b7b9578e84-7059ca701612
+
+FileName: ./bin/qmlcachegen.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlcachegen-exe-b6b26f512da3-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: a76e30cad0bb6f4fe45cb2227b6e8ce5b4ba1107
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlcachegen-exe-b6b26f512da3-7059ca701612
+
+FileName: ./bin/lrelease.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lrelease-exe-fbb7b54c590a-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: b1307793e9e1e446cae1503d18ebe18f6615c261
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lrelease-exe-fbb7b54c590a-7059ca701612
+
+FileName: ./bin/lupdate.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lupdate-exe-85b7106d582b-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 82f7276fa8304cce9b7ca5e8616b24f4c32c15b3
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lupdate-exe-85b7106d582b-7059ca701612
+
+FileName: ./bin/qmllint.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmllint-exe-21e0ef372897-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 573b01827f6e03ae5fdbfbc2b28945f4df5b1e78
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmllint-exe-21e0ef372897-7059ca701612
+
+FileName: ./bin/qmlformat.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlformat-exe-89d400a0c5b9-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 458e2f4c5583d9720f44e991c8b821b5eee32e78
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlformat-exe-89d400a0c5b9-7059ca701612
+
+FileName: ./bin/qmlls.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlls-exe-3125fa2f588a-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: b5ed8569c94240944161a929140c6bcd1c17e886
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlls-exe-3125fa2f588a-7059ca701612
+
+FileName: ./bin/svgtoqml.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-svgtoqml-exe-250e03c3caa9-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: db98d3fd1ffbf0f75d700f60d25a9738fb450040
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-svgtoqml-exe-250e03c3caa9-7059ca701612
+
+FileName: ./bin/assistant.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-assistant-exe-0c71fbadabc5-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 89c9f251072077c147597facb7eeb74751b6887d
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-assistant-exe-0c71fbadabc5-7059ca701612
+
+FileName: ./bin/designer.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-designer-exe-e6f399ec646e-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 7f7daf024b63620181b24d6c44cc189775a34a95
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-designer-exe-e6f399ec646e-7059ca701612
+
+FileName: ./bin/linguist.exe
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-linguist-exe-307414a29ef9-7059ca701612
+FileType: BINARY
+FileChecksum: SHA1: 2d6b377da452b764db4174a67f28ff1db2177af3
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-linguist-exe-307414a29ef9-7059ca701612
+
+PackageName: PySideDeployLibResources_deploy_lib
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: QtGroup
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/pyside6-essentials?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_deploy_lib
+ExternalRef: PACKAGE-MANAGER purl pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_deploy_lib
+ExternalRef: PACKAGE-MANAGER purl pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_deploy_lib
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/qt_for_python/qt_for_python-PySideDeployLibResources_deploy_lib?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_deploy_lib
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: PySideDeployLibResources_deploy_lib
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: 038d166ae91f42214af6ee44811fea704bbb3fe4
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-pyside6-tools-essentials-7059ca701612 CONTAINS SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612
+
+FileName: ./bin/deploy_lib/__init__.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-2a557b27f7c9-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: c06a9bd477e0711babcd9743592c23a6e0b388fe
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-2a557b27f7c9-7059ca701612
+
+FileName: ./bin/deploy_lib/android/__init__.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-55ef69fcec91-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 75e0d0c05b70ba7ea4af21ac16e3733933f8ec74
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-55ef69fcec91-7059ca701612
+
+FileName: ./bin/deploy_lib/android/android_config.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-config-py-768b30764f3b-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: e6838289e49bc492c7bb3b98c6453a5e5067a36c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-config-py-768b30764f3b-7059ca701612
+
+FileName: ./bin/deploy_lib/android/android_helper.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-helper-py-ba83cf04fa43-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: c4798514f3c98ea063ce68e0ad37f4f9f674daf4
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-helper-py-ba83cf04fa43-7059ca701612
+
+FileName: ./bin/deploy_lib/android/buildozer.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-buildozer-py-d38570ac56ea-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 52e0a14636d77b2b6a4e6f9b04331ab170eb6ce3
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-buildozer-py-d38570ac56ea-7059ca701612
+
+FileName: ./bin/deploy_lib/android/recipes/PySide6/__init__.tmpl.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-8f2001ed01ce-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 7ee8217d92d93cca4c391a36c018052e89bbd5a9
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-8f2001ed01ce-7059ca701612
+
+FileName: ./bin/deploy_lib/android/recipes/shiboken6/__init__.tmpl.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-7b82e6965b28-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 5aa19cc4556e3b620250a4c06ad66c1eb69c8332
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-7b82e6965b28-7059ca701612
+
+FileName: ./bin/deploy_lib/commands.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-commands-py-ccaa617c5e98-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: bdd85a414fd935cf22ed64d8da8756099773e639
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-commands-py-ccaa617c5e98-7059ca701612
+
+FileName: ./bin/deploy_lib/config.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-config-py-0ee65c87d2ca-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 9508550a5dafcba85bbdc6c67abf298a4fef63c9
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-config-py-0ee65c87d2ca-7059ca701612
+
+FileName: ./bin/deploy_lib/default.spec
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-default-spec-74b047527348-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 90f00355f4997678d560af980b3e7ed472056979
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-default-spec-74b047527348-7059ca701612
+
+FileName: ./bin/deploy_lib/dependency_util.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-dependency-util-py-930a4aad5590-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 9dbbbf82b8ebb1fb1ac0598ab4980935249b8cad
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-dependency-util-py-930a4aad5590-7059ca701612
+
+FileName: ./bin/deploy_lib/deploy_util.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-deploy-util-py-781b987bc28a-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 87d92cc8561154487f64d19650972c71da40ece1
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-deploy-util-py-781b987bc28a-7059ca701612
+
+FileName: ./bin/deploy_lib/ios/__init__.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-9d685a3d7fe4-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 17aec0d228fe1c89e707e04eb6a3367e9ba2be26
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-9d685a3d7fe4-7059ca701612
+
+FileName: ./bin/deploy_lib/ios/info_plist.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-info-plist-py-3cb9deca9984-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 5f8d59cd13e32100a1f0ac7f6a0e0e70225ee58c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-info-plist-py-3cb9deca9984-7059ca701612
+
+FileName: ./bin/deploy_lib/ios/ios_config.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-config-py-9271571a6697-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 176bb4c802b4533c3b63ee2165d85bd3d073c52a
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-config-py-9271571a6697-7059ca701612
+
+FileName: ./bin/deploy_lib/ios/ios_dependency.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-dependency-py-80bebb636c93-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 4a969f996c069c08eb91ad0ad6a4d8bd3cf2a106
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-dependency-py-80bebb636c93-7059ca701612
+
+FileName: ./bin/deploy_lib/ios/ios_helper.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-helper-py-312b8af6ac60-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 1feda248ec0b585d39aca77db021335b603db1ce
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-helper-py-312b8af6ac60-7059ca701612
+
+FileName: ./bin/deploy_lib/ios/main_mm.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-main-mm-py-d7f67bf48d5b-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: c69c3fe2e3c5683bd7d591c6d2e3635fe4912d77
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-main-mm-py-d7f67bf48d5b-7059ca701612
+
+FileName: ./bin/deploy_lib/ios/pbxproj.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pbxproj-py-cdb7e07d4a1c-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 481edee29949ab385283a5ae644d337419748c66
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pbxproj-py-cdb7e07d4a1c-7059ca701612
+
+FileName: ./bin/deploy_lib/nuitka_helper.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-nuitka-helper-py-212ece38bf5b-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 8816758111e10c86ea6a397e787903771f1f2dc2
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-nuitka-helper-py-212ece38bf5b-7059ca701612
+
+FileName: ./bin/deploy_lib/pyproject_toml_deploy.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyproject-toml-deploy-py-fe040cbad64a-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: dae44e87d431a8161ad389f54669862a828a7d3f
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyproject-toml-deploy-py-fe040cbad64a-7059ca701612
+
+FileName: ./bin/deploy_lib/pyside_icon.icns
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-icns-06c04043c027-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: af7015535a3c8e01759bd1d44c78d799ed8be6ae
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-icns-06c04043c027-7059ca701612
+
+FileName: ./bin/deploy_lib/pyside_icon.ico
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-ico-d9b0df03585d-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: b2428d7e7b6753fb241ee1c91c294235b4c08bb2
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-ico-d9b0df03585d-7059ca701612
+
+FileName: ./bin/deploy_lib/pyside_icon.jpg
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-jpg-05db0498ff18-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: a90591a592ca666f9b6d1434c8adf39cab066a60
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-jpg-05db0498ff18-7059ca701612
+
+FileName: ./bin/deploy_lib/python_helper.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-python-helper-py-b3b8573fb10a-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 4da3246de80b19d77aad9dd30654b01293e1cda1
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-python-helper-py-b3b8573fb10a-7059ca701612
+
+PackageName: PySideDeployLibResources_project_lib
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: QtGroup
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/pyside6-essentials?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_project_lib
+ExternalRef: PACKAGE-MANAGER purl pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_project_lib
+ExternalRef: PACKAGE-MANAGER purl pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_project_lib
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/qt_for_python/qt_for_python-PySideDeployLibResources_project_lib?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_project_lib
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: PySideDeployLibResources_project_lib
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: b103f5b037141b8a03b1bfc0731d8ea99b24f6f0
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-pyside6-tools-essentials-7059ca701612 CONTAINS SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612
+
+FileName: ./bin/project_lib/__init__.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-init-py-616b7084ff40-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 20e18964b08b9718c222b9f1faf37d38498df015
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-init-py-616b7084ff40-7059ca701612
+
+FileName: ./bin/project_lib/commands.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-commands-py-a58d7edcaaae-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 0162215485e138ff2b053a7e96668800e026b869
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-commands-py-a58d7edcaaae-7059ca701612
+
+FileName: ./bin/project_lib/design_studio_project.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-design-studio-project-py-de3e8730e14b-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 297db4910dfda5e0fa39f302967f04e51edd18a3
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-design-studio-project-py-de3e8730e14b-7059ca701612
+
+FileName: ./bin/project_lib/newproject.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-newproject-py-e206841660ca-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 63f62eff8f68f0e00a0cfb5afcee3ccc224ebd8d
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-newproject-py-e206841660ca-7059ca701612
+
+FileName: ./bin/project_lib/project_data.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-project-data-py-953e4c0ea3c2-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 7cf03a5cb3e8ea3ec26b536ffa6d34ff2f828986
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-project-data-py-953e4c0ea3c2-7059ca701612
+
+FileName: ./bin/project_lib/pyproject_json.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-json-py-f9305a491a5c-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 1c60500313f3dc04c0608372e2c8da81fa7d0c3b
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-json-py-f9305a491a5c-7059ca701612
+
+FileName: ./bin/project_lib/pyproject_parse_result.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-parse-result-py-4c205212ed3c-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 749dd8deb413cf1285d0b58f464df7930f71e3b9
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-parse-result-py-4c205212ed3c-7059ca701612
+
+FileName: ./bin/project_lib/pyproject_toml.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-toml-py-f2f2ff5b6d46-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 61f8f2945498d690e4e202fdf05e2c6eb1468e00
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-toml-py-f2f2ff5b6d46-7059ca701612
+
+FileName: ./bin/project_lib/qrc.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-qrc-py-aecf79314512-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: be19cc39a3cc8faf269061f089f0331bcae3ec9c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-qrc-py-aecf79314512-7059ca701612
+
+FileName: ./bin/project_lib/utils.py
+SPDXID: SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-utils-py-7b5c3262517a-7059ca701612
+FileType: OTHER
+FileChecksum: SHA1: 483677dd5828fe7d6264b64a39eb5b6a40e0ee23
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612 CONTAINS SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-utils-py-7b5c3262517a-7059ca701612
+
+PackageName: PySideToolsQtPy2CppTestBaselines
+SPDXID: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-7059ca701612
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: QtGroup
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/pyside6-essentials?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsQtPy2CppTestBaselines
+ExternalRef: PACKAGE-MANAGER purl pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsQtPy2CppTestBaselines
+ExternalRef: PACKAGE-MANAGER purl pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsQtPy2CppTestBaselines
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/qt_for_python/qt_for_python-PySideToolsQtPy2CppTestBaselines?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsQtPy2CppTestBaselines
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: PySideToolsQtPy2CppTestBaselines
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: d839fceff3c8d85f1a728474e8bfda08f5e002f8
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-pyside6-tools-essentials-7059ca701612 CONTAINS SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-7059ca701612
+
+FileName: ./bin/qtpy2cpp_lib/tests/baseline/basic_test.cpp
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-cpp-018234fdeda4-7059ca701612
+FileType: SOURCE
+FileChecksum: SHA1: 4c4b6ba3527cb72ce31e43bf7a8b9bca491338d3
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-cpp-018234fdeda4-7059ca701612
+
+FileName: ./bin/qtpy2cpp_lib/tests/baseline/basic_test.py
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-py-8b9af9df6821-7059ca701612
+FileType: SOURCE
+FileChecksum: SHA1: 8cc2bd75c0bf3fe33ea9d65ad2385349e2bdad00
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-7059ca701612 CONTAINS SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-py-8b9af9df6821-7059ca701612
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>

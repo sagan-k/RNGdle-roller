@@ -1,0 +1,484 @@
+{
+  "components": [
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-7059ca701612",
+      "name": "CMake",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "4.3.2"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-generator-Ninja-7059ca701612",
+      "name": "CMake generator Ninja",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "1.10.2"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CPython-interpreter-7059ca701612",
+      "licenses": [
+        {
+          "acknowledgement": "declared",
+          "expression": "PSF-2.0"
+        }
+      ],
+      "name": "CPython interpreter",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Compiler-MSVC-7059ca701612",
+      "name": "Compiler MSVC",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "19.44.35227.0"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Linker-MSVC-7059ca701612",
+      "name": "Linker MSVC",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "14.44.35227.0"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "cpe": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-2.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "LGPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "PySideDeployLibResources_deploy_lib",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "RESOURCES"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:generic/qt_for_python/qt_for_python-PySideDeployLibResources_deploy_lib?library_name=PySideDeployLibResources_deploy_lib&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:git/code.qt.io/pyside/pyside-setup?library_name=PySideDeployLibResources_deploy_lib&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:github/pyside/pyside-setup?library_name=PySideDeployLibResources_deploy_lib&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        }
+      ],
+      "purl": "pkg:pypi/pyside6-essentials?library_name=PySideDeployLibResources_deploy_lib&vcs_url=https://code.qt.io/pyside/pyside-setup.git",
+      "supplier": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "cpe": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-2.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "LGPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "PySideDeployLibResources_project_lib",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "RESOURCES"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:generic/qt_for_python/qt_for_python-PySideDeployLibResources_project_lib?library_name=PySideDeployLibResources_project_lib&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:git/code.qt.io/pyside/pyside-setup?library_name=PySideDeployLibResources_project_lib&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:github/pyside/pyside-setup?library_name=PySideDeployLibResources_project_lib&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        }
+      ],
+      "purl": "pkg:pypi/pyside6-essentials?library_name=PySideDeployLibResources_project_lib&vcs_url=https://code.qt.io/pyside/pyside-setup.git",
+      "supplier": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "Qt-GPL-exception-1.0"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "PySideToolsQtEssentialsTools",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "CUSTOM_NO_INFIX"
+        }
+      ],
+      "supplier": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-7059ca701612",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "cpe": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "Qt-GPL-exception-1.0"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "PySideToolsQtPy2CppTestBaselines",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "CUSTOM_NO_INFIX"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:generic/qt_for_python/qt_for_python-PySideToolsQtPy2CppTestBaselines?library_name=PySideToolsQtPy2CppTestBaselines&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:git/code.qt.io/pyside/pyside-setup?library_name=PySideToolsQtPy2CppTestBaselines&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:github/pyside/pyside-setup?library_name=PySideToolsQtPy2CppTestBaselines&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        }
+      ],
+      "purl": "pkg:pypi/pyside6-essentials?library_name=PySideToolsQtPy2CppTestBaselines&vcs_url=https://code.qt.io/pyside/pyside-setup.git",
+      "supplier": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "cpe": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-2.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "LGPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "PySideToolsScripts",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "CUSTOM_NO_INFIX"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:generic/qt_for_python/qt_for_python-PySideToolsScripts?library_name=PySideToolsScripts&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:git/code.qt.io/pyside/pyside-setup?library_name=PySideToolsScripts&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:github/pyside/pyside-setup?library_name=PySideToolsScripts&vcs_url=https://code.qt.io/pyside/pyside-setup.git"
+        }
+      ],
+      "purl": "pkg:pypi/pyside6-essentials?library_name=PySideToolsScripts&vcs_url=https://code.qt.io/pyside/pyside-setup.git",
+      "supplier": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library",
+      "version": "6.12.1"
+    }
+  ],
+  "dependencies": [
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612",
+        "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-7059ca701612",
+        "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612",
+        "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612",
+        "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612",
+        "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-7059ca701612",
+        "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-generator-Ninja-7059ca701612",
+        "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CPython-interpreter-7059ca701612",
+        "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Compiler-MSVC-7059ca701612",
+        "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Linker-MSVC-7059ca701612"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-7059ca701612"
+    },
+    {
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-7059ca701612"
+    },
+    {
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-7059ca701612"
+    },
+    {
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-7059ca701612"
+    },
+    {
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-7059ca701612"
+    },
+    {
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-7059ca701612"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-essentials-7059ca701612"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-7059ca701612"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-essentials-7059ca701612"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-generator-Ninja-7059ca701612"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-essentials-7059ca701612"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CPython-interpreter-7059ca701612"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-essentials-7059ca701612"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Compiler-MSVC-7059ca701612"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-essentials-7059ca701612"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Linker-MSVC-7059ca701612"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      {
+        "name": "QtGroup"
+      }
+    ],
+    "component": {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-essentials-7059ca701612",
+      "description": "Built by CMake 4.3.2 with Release configuration for Windows (AMD64)\n",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "git://code.qt.io/pyside/pyside-setup.git"
+        }
+      ],
+      "manufacturer": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "name": "pyside6-tools-essentials",
+      "supplier": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "framework",
+      "version": "6.12.1"
+    },
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "manufacturer": {
+      "name": "QtGroup",
+      "url": [
+        "https://qt.io"
+      ]
+    },
+    "supplier": {
+      "name": "QtGroup",
+      "url": [
+        "https://qt.io"
+      ]
+    },
+    "timestamp": "2026-11-27T09:18:31+00:00",
+    "tools": {
+      "components": [
+        {
+          "description": "Build system tool used to build the project.",
+          "name": "cmake",
+          "type": "application",
+          "version": "4.3.2"
+        }
+      ]
+    }
+  },
+  "serialNumber": "urn:uuid:54b96b41-996d-5ba1-a554-c74133febc12",
+  "version": 1,
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6"
+}

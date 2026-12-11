@@ -1,0 +1,3088 @@
+{
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "creationInfo": {
+        "created": "2026-11-27T09:16:41Z",
+        "creators": [
+            "Organization: QtGroup",
+            "Tool: Qt Build System"
+        ],
+        "comment": "This SPDX document was created from CMake 4.3.2, using the qt\nbuild system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake"
+    },
+    "dataLicense": "CC0-1.0",
+    "hasExtractedLicensingInfos": [
+        {
+            "extractedText": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n",
+            "licenseId": "LicenseRef-Qt-Commercial"
+        }
+    ],
+    "name": "shiboken6-6.12.1",
+    "spdxVersion": "SPDX-2.3",
+    "documentNamespace": "https://qt.io/spdxdocs/shiboken6-6.12.1-host-windows-amd64-target-windows-msvc-amd64-de696cb1-7ff0-5bea-a3c0-5fb6716ea544",
+    "packages": [
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-925e112545a1",
+            "builtDate": "2026-11-27T09:16:41Z",
+            "comment": "Built by CMake 4.3.2 with Release configuration for Windows (AMD64)",
+            "copyrightText": "2026 QtGroup",
+            "downloadLocation": "git://code.qt.io/pyside/pyside-setup.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/QtGroup/shiboken6@6.12.1",
+                    "referenceType": "purl"
+                }
+            ],
+            "filesAnalyzed": false,
+            "homepage": "https://qt.io",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "shiboken6",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-system-3rdparty-CPython-925e112545a1",
+            "comment": "\nPython used at build time. The limited API (abi3) binaries can run with a different Python version.\nCMake target name: shiboken6SbomPythonRuntime\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:python:python:3.14.3:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "PSF-2.0",
+            "name": "CPython",
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "3.14.3"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "comment": "\nCMake target name: libshiboken\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/pyside/pyside-setup.git#libshiboken",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:pypi/shiboken6?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=libshiboken#libshiboken",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=libshiboken#libshiboken",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=libshiboken#libshiboken",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/qt_for_python/qt_for_python-libshiboken?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=libshiboken#libshiboken",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "libshiboken",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "2e0181f84e66be3b78de9ce6a8571c7b88ba2002"
+            },
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-system-3rdparty-NumPy-925e112545a1",
+            "comment": "\nOnly the NumPy C API headers are used at build time. NumPy is optional at runtime.\nCMake target name: shiboken6SbomNumPy\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:pypi/numpy@2.4.6",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:numpy:numpy:2.4.6:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "NumPy",
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "2.4.6"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "comment": "\nCMake target name: shibokenmodule\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/pyside/pyside-setup.git#shibokenmodule",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:pypi/shiboken6?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=shibokenmodule#shibokenmodule",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=shibokenmodule#shibokenmodule",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=shibokenmodule#shibokenmodule",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/qt_for_python/qt_for_python-shibokenmodule?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=shibokenmodule#shibokenmodule",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "shibokenmodule",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "79a1f42ce66e5155cc97251ea69b5a3f3d78e7e8"
+            },
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "comment": "\nCMake target name: Shiboken6PackageConfigFiles\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/pyside/pyside-setup.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:pypi/shiboken6?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=Shiboken6PackageConfigFiles",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=Shiboken6PackageConfigFiles",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=Shiboken6PackageConfigFiles",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/qt_for_python/qt_for_python-Shiboken6PackageConfigFiles?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=Shiboken6PackageConfigFiles",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseDeclared": "BSD-3-Clause",
+            "name": "Shiboken6PackageConfigFiles",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "64f92a4343e5a4a913f218b614b7501cbe44548d"
+            },
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-system-build-tool-CMake-925e112545a1",
+            "comment": "\nCMake target name: shiboken6SbomBuildToolCMake\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "CMake",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "4.3.2"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-system-build-tool-CMake-generator-Ninja-925e112545a1",
+            "comment": "\nCMake target name: shiboken6SbomBuildToolCMakeGenerator\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "CMake generator Ninja",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "1.10.2"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-system-build-tool-Compiler-MSVC-925e112545a1",
+            "comment": "\nCMake target name: shiboken6SbomBuildToolCompiler\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "Compiler MSVC",
+            "primaryPackagePurpose": "OTHER",
+            "summary": "The compiler as identified by CMake, running on 'Windows' (AMD64)",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "19.44.35227.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-system-build-tool-Linker-MSVC-925e112545a1",
+            "comment": "\nCMake target name: shiboken6SbomBuildToolLinker\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "Linker MSVC",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "14.44.35227.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-shiboken6-system-build-tool-CPython-interpreter-925e112545a1",
+            "comment": "\nCMake target name: shiboken6SbomBuildToolPython\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:python:python:3.14.3:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "PSF-2.0",
+            "name": "CPython interpreter",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "3.14.3"
+        }
+    ],
+    "files": [
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "596a2f147b7fa82e59ba7353bae9bb04582e9f0e"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/shiboken6.abi3.dll",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "c4e5d09e7686a2ec336e56b8880ede8c83def560"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/shiboken6.abi3.lib",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-autodecref-h-d79c6813e016-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "743a0533a06b0c077468618e037eab26a23db08c"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/autodecref.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-basewrapper-h-a42e3021ea21-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "e2693aaf0cade59fa90a0931e0d4a79273b97863"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/basewrapper.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-basewrapper-p-h-0e41e041a88a-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "f309ec19540e9ca3af030b9169c3f01f24b24c2e"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/basewrapper_p.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-bindingmanager-h-ffdfbd788ac7-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "c61a7ff4cf66b2338c93d5c68f4880b8c2c5cd9c"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/bindingmanager.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-gilstate-h-b3a0992a4d3a-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ff077312ed4cd07f755376e0beff44a034c3b969"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/gilstate.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-helper-h-68919bfb3cbe-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "8ffeba72800f301d7794ab4401fd5119d8c150a8"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/helper.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-pyobjectholder-h-7ad900b181be-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "afa75c09228d52f16626f0a439c988b2e3d50312"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/pyobjectholder.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkarrayconverter-h-55ae54c4717f-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "f2c823903ace0e6742b2d911b11ce8bc6eeb44da"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkarrayconverter.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkarrayspan-p-h-e03cd7745133-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "d7b893a8c5963ced4d454aa95174d082c2867723"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkarrayspan_p.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkbindingutils-h-8f42af841ba6-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "e34f9a3f8a9d5d2e386359caedb44285ab679833"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkbindingutils.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkcontainer-h-f682581db052-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "2c7295a1d5d3280e3ae7fa2288f27ce60a4a48e3"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkcontainer.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkconverter-h-2d60d56141b8-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "994f1fcc2a9e713c5510d369b227e0b8073762d6"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkconverter.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkcpptonumpy-h-696e81570389-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "06e71067084e7270af0750c2934b2b3826fc786e"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkcpptonumpy.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkdestructorentry-h-65c198c0d157-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "4e26f4517ddf35e5b66f68581c3852127f8b18c8"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkdestructorentry.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkenum-h-e5639d20cf40-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "e330c67dfd7dc229c7b741faab32465005150bb0"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkenum.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkenum-p-h-3a7837d23208-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ff80f3fc9f821ffd0ba7182496a0ff30049f42e7"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkenum_p.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkerrors-h-b400f466e78f-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "adce50b419320dba5ae5579543853323f068167e"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkerrors.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkfeature-base-h-0384d36a9a31-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "0a288c9555f1cb821d67dfbfaf681a383052ee47"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkfeature_base.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkmodule-h-652750744b77-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "5bba4083ef0d12b948173f7c06fdb2e4011512eb"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkmodule.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkmodule-p-h-83cc1f4b82f5-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "b735fcbfe2a3cf3ec03a2842d652d9e8d768c373"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkmodule_p.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbknumpycheck-h-951998b3df89-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "9a6fc7b5dd6d35fb190645aa0ef783a78f78cabb"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbknumpycheck.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbknumpyview-h-dc2ec4bf099a-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "1c0e0830c7d58f35f51287e99b7271387c08ba2a"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbknumpyview.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkstring-h-87dc9d15bf65-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "c3c94973581bdb846697b9b986e2890732337702"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkstring.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkcppstring-h-139386b5e802-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ff2be41231db27ca7bf66b89755545759d0c772f"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkcppstring.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbksmartpointer-h-abc982a656a6-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "e652b32fbdadc9950dfda55f39c2efec33689060"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbksmartpointer.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkstaticstrings-h-57e626353b20-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "730fa6d0350d480138d83b48c87fb8fd9154cd78"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkstaticstrings.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbktypefactory-h-4425a48f18b2-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ea7a610617f576d63e9310b2c1fe94f045b2602d"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbktypefactory.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-shiboken-h-a0d55b5841a3-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "aa99dd160b8fa83389cd7289da9cfdc5ba08179b"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/shiboken.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-shibokenmacros-h-419eac010d6e-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "56c79d9f0aa67f754d8a32271c9eeaa1508508dc"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/shibokenmacros.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-shibokenclasshelpermacros-h-80d713870da2-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "81845360df88b2816c0ba0030dc18a414bea34c0"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/shibokenclasshelpermacros.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-threadstatesaver-h-ff3531d273fd-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "d2ecd83913a6e9cb530419a530e14a373a8f46b6"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/threadstatesaver.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-shibokenbuffer-h-82d74aba4961-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ab375538504cad9ff429df576ff01cc23b303f9c"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/shibokenbuffer.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkpep-h-56cce6f6626c-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "b9b7b64be1480613e67988797961759abe3a986d"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkpep.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkpepbuffer-h-17eba1d40817-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "78c5b3ac2d10c81bef98ddb7005039ed6341e990"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkpepbuffer.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkpython-h-a3ce468aa459-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "82bff9bd7233c5bff7ce79af2e64ee03f40f5fbc"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkpython.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkwindows-h-0f10dfc7f4f4-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "fcf4c4ddcb58353bf5110e632fd64cc4c5f612a4"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkwindows.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-pep384impl-h-548bc4db2ea5-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "45ce08f9e5a031c94469e5bf1d057862a3026432"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/pep384impl.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-pep384impl-p-h-1036601ca71a-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "c7048b88c7d00ba67da3fcef0e36c97d19bd6e00"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/pep384impl_p.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-pep384ext-h-5b1ea6988f98-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "05acb741caf38c90428ee8c442bde9ad53d8b354"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/pep384ext.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-voidptr-h-20b8305ff15a-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "7eae87d2290920ba769d1858de7ad1fb301b357f"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/voidptr.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-bufferprocs-py37-h-47a5fb5a61ac-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "43245bed0f65ba6f3da770563242773bd3494084"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/bufferprocs_py37.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-sbkversion-h-464c05a9eb27-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "942c32fe59dceaa17306d9aa2819213f26e717e7"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/sbkversion.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-signature-h-c2dfa7bb3997-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "f304431899828f455d279509e9d23fb684367204"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/signature.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-signature-p-h-cc68d3db504a-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "85fa179e920cfdfa0e5a45a7e69d6f5cfedbc782"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./include/shiboken6/signature_p.h",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-TARGET-FILE-NAME-libshiboken-0724a303dd58-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "596a2f147b7fa82e59ba7353bae9bb04582e9f0e"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./shiboken6/shiboken6.abi3.dll",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-libshiboken-TARGET-LINKER-FILE-NAME-libshiboken-1f3133be4ab0-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "c4e5d09e7686a2ec336e56b8880ede8c83def560"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./shiboken6/shiboken6.abi3.lib",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-shibokenmodule-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "a7508b988fe1eb03412d08b33f3d29bbe091273a"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./Lib/site-packages/shiboken6/Shiboken.pyd",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-shibokenmodule-config-py-9c5dcad04133-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "f6e695d238cc2d17ad404f3ac0a43ac11cc72ccc"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./Lib/site-packages/shiboken6/_config.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-shibokenmodule-Shiboken-pyi-b052af13fe14-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "c34006d48e4f63ed758882096d8faca9a794e385"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./Lib/site-packages/shiboken6/Shiboken.pyi",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-shibokenmodule-py-typed-72be3d13fa06-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "5095970909977382fc65310fdc2e956dd7bc8928"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./Lib/site-packages/shiboken6/py.typed",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-shibokenmodule-init-py-90386f666ded-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ef64259a9879d65d8c80bf0e6623fd1f1085dd68"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./Lib/site-packages/shiboken6/__init__.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-library-shibokenmodule-git-shiboken-module-version-py-674a17f38b43-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "2b07ebb8dca3e4fa9d11de8317da8c9c8ddfb1a9"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./Lib/site-packages/shiboken6/_git_shiboken_module_version.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-cmake-b26d9f0f11d8-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "d9d13ca90630641d3f09d2a4f2d670fdbdf312e6"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/cmake/Shiboken6/Shiboken6Config.cmake",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-abi3-cmake-64d9ed894487-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "d7732c025bc58fb97283c93a4601c8f7fd0c833b"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/cmake/Shiboken6/Shiboken6Config.abi3.cmake",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6ConfigVersion-cmake-b39d4f8b44e1-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "60186de51a1c1942140736968210a9a4585071a2"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/cmake/Shiboken6/Shiboken6ConfigVersion.cmake",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-ShibokenHelpers-cmake-ba486d0bfd89-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "0989287e32dc3513e35f241414014dc80ec026ae"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/cmake/Shiboken6/ShibokenHelpers.cmake",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-shiboken6-pc-afff7aac1d80-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "3309a23788220317667f738a13fd17de3b45bcc6"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/pkgconfig/shiboken6.pc",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-b3e127cd4de2-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "a87de2ee5acdacb080d69c2ac943b4763a8aa111"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/cmake/Shiboken6/Shiboken6Targets.cmake",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-a7a53f0bcb4c-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "955b9b0b262a31add54616c19c69710f399759b0"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/cmake/Shiboken6/Shiboken6Targets-release.cmake",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-f875c2176b08-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "5cdb5d1e582f0f49f242afb71f503d8c63d0f851"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/wheels/cmake/Shiboken6/Shiboken6Targets.cmake",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-e6b95dc89e1a-925e112545a1",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "07e3d4750f1a2f3e053943a96517391578cacaa6"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/wheels/cmake/Shiboken6/Shiboken6Targets-release.cmake",
+            "fileTypes": [
+                "TEXT"
+            ],
+            "licenseConcluded": "BSD-3-Clause",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-925e112545a1",
+            "relationshipType": "DESCRIBES"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-system-build-tool-CMake-925e112545a1",
+            "comment": "SPDXRef-Package-shiboken6-925e112545a1 is built using CMake version 4.3.2",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-925e112545a1",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-system-build-tool-CMake-generator-Ninja-925e112545a1",
+            "comment": "SPDXRef-Package-shiboken6-925e112545a1 is built using generator CMAKE_GENERATOR: 'Ninja' and CMAKE_MAKE_PROGRAM: 'ninja.exe' version '1.10.2'",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-925e112545a1",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-system-build-tool-Compiler-MSVC-925e112545a1",
+            "comment": "SPDXRef-Package-shiboken6-925e112545a1 is built by compiler: 'MSVC' version: '19.44.35227.0' frontend variant: 'MSVC'",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-925e112545a1",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-system-build-tool-Linker-MSVC-925e112545a1",
+            "comment": "SPDXRef-Package-shiboken6-925e112545a1 is built by linker 'MSVC' version '14.44.35227.0' frontend variant: 'MSVC'",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-925e112545a1",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-system-3rdparty-CPython-925e112545a1",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/autodecref.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/basewrapper.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/basewrapper.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/basewrapper_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/basewrapper_info.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/bindingmanager.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/bindingmanager.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/bufferprocs_py37.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/bufferprocs_py37.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/debugfreehook.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/debugfreehook.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/gilstate.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/gilstate.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/helper.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/helper.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384ext.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384ext.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384impl.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384impl.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384impl_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pyobjectholder.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkarrayconverter.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkarrayconverter.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkarrayconverter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkarrayspan_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkbindingutils.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkbindingutils.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcontainer.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcontainer.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkconverter.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkconverter.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkconverter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcppstring.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcppstring.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcpptonumpy.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkdestructorentry.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkenum.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkenum.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkenum_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkerrors.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkerrors.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkfeature_base.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkfeature_base.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkmodule.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkmodule.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkmodule_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbknumpy.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbknumpycheck.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbknumpyview.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkpep.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkpepbuffer.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkpython.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbksmartpointer.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbksmartpointer.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstaticstrings.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstaticstrings.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstaticstrings_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstring.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstring.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbktypefactory.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbktypefactory.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkwindows.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shiboken.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shibokenbuffer.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shibokenbuffer.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shibokenmacros.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shibokenclasshelpermacros.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/threadstatesaver.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/threadstatesaver.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/voidptr.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/voidptr.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/embed/signature_bootstrap_inc.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/embed/signature_inc.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature/signature.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature/signature_globals.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature/signature_extend.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature/signature_helper.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/autodecref.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/basewrapper.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/basewrapper.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/basewrapper_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/basewrapper_info.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/bindingmanager.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/bindingmanager.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/bufferprocs_py37.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/bufferprocs_py37.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/debugfreehook.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/debugfreehook.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/gilstate.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/gilstate.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/helper.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/helper.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384ext.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384ext.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384impl.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384impl.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pep384impl_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/pyobjectholder.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkarrayconverter.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkarrayconverter.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkarrayconverter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkarrayspan_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkbindingutils.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkbindingutils.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcontainer.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcontainer.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkconverter.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkconverter.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkconverter_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcppstring.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcppstring.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkcpptonumpy.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkdestructorentry.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkenum.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkenum.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkenum_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkerrors.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkerrors.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkfeature_base.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkfeature_base.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkmodule.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkmodule.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkmodule_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbknumpy.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbknumpycheck.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbknumpyview.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkpep.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkpepbuffer.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkpython.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbksmartpointer.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbksmartpointer.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstaticstrings.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstaticstrings.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstaticstrings_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstring.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkstring.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbktypefactory.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbktypefactory.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/sbkwindows.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shiboken.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shibokenbuffer.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shibokenbuffer.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shibokenmacros.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/shibokenclasshelpermacros.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/threadstatesaver.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/threadstatesaver.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/voidptr.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/voidptr.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/embed/signature_bootstrap_inc.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/embed/signature_inc.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature/signature.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature/signature_globals.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature/signature_extend.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-libshiboken-ImportLibrary-925e112545a1",
+            "comment": "/src_dir/shiboken6/libshiboken/signature/signature_helper.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-autodecref-h-d79c6813e016-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-autodecref-h-d79c6813e016-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-basewrapper-h-a42e3021ea21-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-basewrapper-h-a42e3021ea21-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-basewrapper-p-h-0e41e041a88a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-basewrapper-p-h-0e41e041a88a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-bindingmanager-h-ffdfbd788ac7-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-bindingmanager-h-ffdfbd788ac7-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-gilstate-h-b3a0992a4d3a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-gilstate-h-b3a0992a4d3a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-helper-h-68919bfb3cbe-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-helper-h-68919bfb3cbe-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-pyobjectholder-h-7ad900b181be-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-pyobjectholder-h-7ad900b181be-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkarrayconverter-h-55ae54c4717f-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkarrayconverter-h-55ae54c4717f-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkarrayspan-p-h-e03cd7745133-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkarrayspan-p-h-e03cd7745133-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkbindingutils-h-8f42af841ba6-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkbindingutils-h-8f42af841ba6-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkcontainer-h-f682581db052-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkcontainer-h-f682581db052-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkconverter-h-2d60d56141b8-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkconverter-h-2d60d56141b8-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkcpptonumpy-h-696e81570389-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkcpptonumpy-h-696e81570389-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkdestructorentry-h-65c198c0d157-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkdestructorentry-h-65c198c0d157-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkenum-h-e5639d20cf40-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkenum-h-e5639d20cf40-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkenum-p-h-3a7837d23208-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkenum-p-h-3a7837d23208-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkerrors-h-b400f466e78f-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkerrors-h-b400f466e78f-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkfeature-base-h-0384d36a9a31-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkfeature-base-h-0384d36a9a31-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkmodule-h-652750744b77-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkmodule-h-652750744b77-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkmodule-p-h-83cc1f4b82f5-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkmodule-p-h-83cc1f4b82f5-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbknumpycheck-h-951998b3df89-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbknumpycheck-h-951998b3df89-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbknumpyview-h-dc2ec4bf099a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbknumpyview-h-dc2ec4bf099a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkstring-h-87dc9d15bf65-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkstring-h-87dc9d15bf65-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkcppstring-h-139386b5e802-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkcppstring-h-139386b5e802-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbksmartpointer-h-abc982a656a6-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbksmartpointer-h-abc982a656a6-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkstaticstrings-h-57e626353b20-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkstaticstrings-h-57e626353b20-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbktypefactory-h-4425a48f18b2-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbktypefactory-h-4425a48f18b2-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-shiboken-h-a0d55b5841a3-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-shiboken-h-a0d55b5841a3-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-shibokenmacros-h-419eac010d6e-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-shibokenmacros-h-419eac010d6e-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-shibokenclasshelpermacros-h-80d713870da2-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-shibokenclasshelpermacros-h-80d713870da2-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-threadstatesaver-h-ff3531d273fd-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-threadstatesaver-h-ff3531d273fd-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-shibokenbuffer-h-82d74aba4961-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-shibokenbuffer-h-82d74aba4961-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkpep-h-56cce6f6626c-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkpep-h-56cce6f6626c-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkpepbuffer-h-17eba1d40817-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkpepbuffer-h-17eba1d40817-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkpython-h-a3ce468aa459-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkpython-h-a3ce468aa459-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkwindows-h-0f10dfc7f4f4-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkwindows-h-0f10dfc7f4f4-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-pep384impl-h-548bc4db2ea5-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-pep384impl-h-548bc4db2ea5-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-pep384impl-p-h-1036601ca71a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-pep384impl-p-h-1036601ca71a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-pep384ext-h-5b1ea6988f98-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-pep384ext-h-5b1ea6988f98-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-voidptr-h-20b8305ff15a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-voidptr-h-20b8305ff15a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-bufferprocs-py37-h-47a5fb5a61ac-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-bufferprocs-py37-h-47a5fb5a61ac-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkversion-h-464c05a9eb27-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-sbkversion-h-464c05a9eb27-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-signature-h-c2dfa7bb3997-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-signature-h-c2dfa7bb3997-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-signature-p-h-cc68d3db504a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-signature-p-h-cc68d3db504a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-TARGET-FILE-NAME-libshiboken-0724a303dd58-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-TARGET-FILE-NAME-libshiboken-0724a303dd58-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-TARGET-LINKER-FILE-NAME-libshiboken-1f3133be4ab0-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-libshiboken-TARGET-LINKER-FILE-NAME-libshiboken-1f3133be4ab0-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-system-3rdparty-NumPy-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-system-3rdparty-CPython-925e112545a1",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-library-shibokenmodule-925e112545a1",
+            "comment": "/build_dir/shiboken6/shibokenmodule/Shiboken/shiboken_module_wrapper.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-config-py-9c5dcad04133-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-config-py-9c5dcad04133-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-Shiboken-pyi-b052af13fe14-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-Shiboken-pyi-b052af13fe14-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-py-typed-72be3d13fa06-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-py-typed-72be3d13fa06-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-init-py-90386f666ded-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-init-py-90386f666ded-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-git-shiboken-module-version-py-674a17f38b43-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-library-shibokenmodule-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-library-shibokenmodule-git-shiboken-module-version-py-674a17f38b43-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-cmake-b26d9f0f11d8-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-cmake-b26d9f0f11d8-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-abi3-cmake-64d9ed894487-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-abi3-cmake-64d9ed894487-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6ConfigVersion-cmake-b39d4f8b44e1-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6ConfigVersion-cmake-b39d4f8b44e1-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-ShibokenHelpers-cmake-ba486d0bfd89-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-ShibokenHelpers-cmake-ba486d0bfd89-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-shiboken6-pc-afff7aac1d80-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-shiboken6-pc-afff7aac1d80-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-b3e127cd4de2-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-b3e127cd4de2-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-a7a53f0bcb4c-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-a7a53f0bcb4c-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-f875c2176b08-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-f875c2176b08-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-e6b95dc89e1a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-925e112545a1",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-e6b95dc89e1a-925e112545a1",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-shiboken6-system-build-tool-CPython-interpreter-925e112545a1",
+            "comment": "SPDXRef-Package-shiboken6-925e112545a1 is built using Python interpreter: 'CPython' Python version: '3.14.3'",
+            "relatedSpdxElement": "SPDXRef-Package-shiboken6-925e112545a1",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        }
+    ]
+}
