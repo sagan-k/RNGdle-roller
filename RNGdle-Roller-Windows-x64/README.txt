@@ -13,6 +13,9 @@ Choose 1 to 6 parallel browsers in Settings before starting a run. The
 default is 4. The browsers share a dashboard and capture folder. Each loads
 up to three upcoming pages ahead of time. Selected screenshots render in the
 background with the revealed score.
+With four or more parallel browsers, the browser processes run at below-normal
+CPU priority. The app limits simultaneous page preparation to the selected
+browser count and warms one replacement browser at a time.
 Prefer GPU acceleration in Settings requests hardware rendering for the next run
 and is enabled by default.
 Lifetime Mythics includes older saved Mythics and tracks new Mythic rolls

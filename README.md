@@ -8,7 +8,7 @@ RNGdle Roller runs the web game in a hidden browser and saves screenshots for th
 - **Parallel browsers** in Settings controls how many hidden browsers roll at once. Windows supports 1–6 (default 4) and Linux supports 1–2 (default 2). Each browser prepares up to three upcoming game pages. All browsers feed the same dashboard and capture folder, and up to two selected screenshots can render at a time.
 - **Best scores** ranks up to 100 screenshots in the capture folder by RNGdle EP, including earlier RNGdle Roller captures it can read. Open a ranked row to see its screenshot. New captures store their exact EP and rarity in the PNG itself.
 - **Captures** shows the rolled number, EP, and rarity in a thumbnail filmstrip. **Result** frames the score card and **Fit** shows the whole screenshot. Scroll or pinch to zoom, drag to pan, or select **Expand** for more space.
-- An on-device JSON index reuses screenshot metadata across launches. The roller keeps Chromium's asset cache warm between rolls and clears RNGdle site storage and cookies before reusing a context.
+- An on-device JSON index reuses screenshot metadata across launches. The roller keeps Chromium's asset cache warm between rolls and clears RNGdle site storage and cookies before reusing a context. If a browser accumulates too many renderer processes, the roller warms a replacement in the background and switches between rolls. It prepares one replacement browser at a time.
 - **Settings** controls capture tiers and desktop notifications. Anomaly and Mythic are selected by default. On Windows, **Prefer GPU acceleration** requests hardware rendering and is enabled by default. Linux uses software rendering.
 - Closing the window while rolling sends it to the system tray when one is available. Use the tray to reopen the app, stop rolling, or quit.
 - Screenshot notifications show the roll, tier, and EP. Click one to open its screenshot in Captures. On Linux, the notification's **Open RNGdle Roller** action uses `notify-send` from libnotify when available.
@@ -16,6 +16,8 @@ RNGdle Roller runs the web game in a hidden browser and saves screenshots for th
 ## Windows
 
 Extract the full distribution and open **RNGdle Roller.exe** in the `RNGdle-Roller-Windows-x64` folder. The app prefers Chromium Headless Shell. Install it from that folder with `.\python\python.exe -m playwright install --only-shell chromium`. Microsoft Edge is the fallback, including when the shell cannot provide hardware rendering and GPU acceleration is preferred. Python, Qt and Playwright come in the folder. Screenshots and preferences live under `%LOCALAPPDATA%\RNGdle Roller`.
+
+With four or more parallel browsers, Windows runs the roller's browser processes at below-normal CPU priority and limits simultaneous page preparation to the selected browser count. This helps keep foreground apps responsive during a run.
 
 ## Linux
 
