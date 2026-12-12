@@ -1,1 +1,31 @@
-# RNGdle-roller
+# RNGdle Roller
+
+RNGdle Roller runs the web game in a hidden browser and saves screenshots for the tiers you select. Linux and Windows use the same desktop interface.
+
+- The dashboard keeps the roll controls, recent rolls, best scores, and capture viewer visible together. Use the arrow buttons to page through scores and captures. Open **Settings** from the header.
+- **Lifetime Mythics** counts every Mythic the app records, even with screenshots disabled. It imports older Mythic captures and saved score history when available, and the count stays on this device across restarts.
+- **Live roll** shows the latest rarity percentile, 50 recent results, and your roll rate. The header reports average seconds per roll once the browser is ready. Use **Ctrl+R** to start or stop.
+- The roller prepares up to three upcoming game pages and reads results as soon as they appear. Up to two selected screenshots can render in the background.
+- **Best scores** ranks up to 100 screenshots in the capture folder by RNGdle EP, including earlier RNGdle Roller captures it can read. Open a ranked row to see its screenshot. New captures store their exact EP and rarity in the PNG itself.
+- **Captures** shows the rolled number, EP, and rarity in a thumbnail filmstrip. **Result** frames the score card and **Fit** shows the whole screenshot. Scroll or pinch to zoom, drag to pan, or select **Expand** for more space.
+- An on-device JSON index reuses screenshot metadata across launches. The roller keeps Chromium's asset cache warm between rolls and clears RNGdle site storage and cookies before reusing a context.
+- **Settings** controls capture tiers and desktop notifications. Anomaly and Mythic are selected by default.
+- Closing the window while rolling sends it to the system tray when one is available. Use the tray to reopen the app, stop rolling, or quit.
+- Screenshot notifications show the roll, tier, and EP. Click one to open its screenshot in Captures. On Linux, the notification's **Open RNGdle Roller** action uses `notify-send` from libnotify when available.
+
+## Windows
+
+Extract the full distribution and open **RNGdle Roller.exe** in the `RNGdle-Roller-Windows-x64` folder. Windows 10 or 11 x64 and Microsoft Edge are required. Python, Qt and Playwright come in the folder. Screenshots and preferences live under `%LOCALAPPDATA%\RNGdle Roller`.
+
+## Linux
+
+From the project folder, set up Python and Playwright's Chromium once.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install PySide6 playwright
+.venv/bin/python -m playwright install chromium
+./rngdle-roller
+```
+
+The launcher uses the project's `.venv` if present. You can also set `RNGDLE_PYTHON` to a Python interpreter with both packages installed. New Linux installs save data to `${XDG_DATA_HOME:-~/.local/share}/rngdle-roller`. Set `RNGDLE_DATA_DIR` to an existing data folder to keep using its screenshots and preferences.

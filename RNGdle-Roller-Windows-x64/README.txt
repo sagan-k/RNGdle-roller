@@ -2,20 +2,36 @@ RNGdle Roller for Windows
 
 1. Extract the entire ZIP into a folder.
 2. Double-click RNGdle Roller.exe inside that folder.
-3. Open Parameters to choose the tiers to capture, then click Start rolling.
+3. Open Settings to choose your capture tiers, then select Start rolling
+   on the Dashboard or press Ctrl+R.
+
+The dashboard keeps live rolls, recent rolls, best scores, and the capture
+viewer visible together. Page through scores and captures with the arrow
+buttons. Open Settings from the header. The header shows
+average seconds per roll, and Captures shows each roll's EP and rarity.
+Up to three upcoming game pages load ahead of time. Selected screenshots
+render in the background with the revealed score while rolling continues.
+Lifetime Mythics includes older saved Mythics and tracks new Mythic rolls
+even when screenshots are disabled.
+Best scores ranks up to 100 screenshots by RNGdle EP, including
+earlier RNGdle Roller captures it can read. Open a ranked row to see its
+screenshot. The filmstrip shows EP and rarity beside each thumbnail. Use
+Result to frame the score card, Fit for the full screenshot, or Expand
+for a larger in-app viewer.
 
 Requirements
 
 64-bit Windows 10 or 11, Microsoft Edge installed, and an internet connection.
 Python, Qt, and Playwright are bundled. Keep the EXE with the other files.
 
-The browser stays hidden, and each selected result is saved as a PNG. By
-default, Anomaly and Mythic are selected. Changes apply to upcoming rolls.
-Use Open screenshots folder to view your captures. The default location is
+The browser stays hidden. Screenshots are saved as PNGs, with Anomaly and
+Mythic selected by default. The default folder is
 %LOCALAPPDATA%\RNGdle Roller\rngdle-screenshots.
 
-While rolling, closing the window hides it in the system tray if available.
-Use Stop rolling or the tray menu to stop the app.
+Closing the window while rolling hides the app in the system tray when
+available. Use the tray menu or dashboard to stop rolling.
+Screenshot notifications show the roll, tier, and EP. Click the tray popup
+to open its screenshot in Captures.
 
-The EXE is unsigned. Python and the bundled packages include their license
-information in the python folder.
+The EXE is unsigned. License information is included alongside the bundled
+font and in the python folder.
