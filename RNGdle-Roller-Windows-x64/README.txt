@@ -9,8 +9,12 @@ The dashboard keeps live rolls, recent rolls, best scores, and the capture
 viewer visible together. Page through scores and captures with the arrow
 buttons. Open Settings from the header. The header shows
 average seconds per roll, and Captures shows each roll's EP and rarity.
-Up to three upcoming game pages load ahead of time. Selected screenshots
-render in the background with the revealed score while rolling continues.
+Choose 1 to 6 parallel browsers in Settings before starting a run. The
+default is 4. The browsers share a dashboard and capture folder. Each loads
+up to three upcoming pages ahead of time. Selected screenshots render in the
+background with the revealed score.
+Prefer GPU acceleration in Settings requests hardware rendering for the next run
+and is enabled by default.
 Lifetime Mythics includes older saved Mythics and tracks new Mythic rolls
 even when screenshots are disabled.
 Best scores ranks up to 100 screenshots by RNGdle EP, including
@@ -24,7 +28,7 @@ Requirements
 64-bit Windows 10 or 11, Microsoft Edge installed, and an internet connection.
 Python, Qt, and Playwright are bundled. Keep the EXE with the other files.
 
-The browser stays hidden. Screenshots are saved as PNGs, with Anomaly and
+The browsers stay hidden. Screenshots are saved as PNGs, with Anomaly and
 Mythic selected by default. The default folder is
 %LOCALAPPDATA%\RNGdle Roller\rngdle-screenshots.
 

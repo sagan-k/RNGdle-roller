@@ -1,4 +1,4 @@
-"""Paths and screenshot preferences shared by the app and roller."""
+"""Paths and preferences shared by the app and roller."""
 
 import json
 import os
@@ -17,6 +17,8 @@ SCREENSHOTS = DATA / "rngdle-screenshots"
 SETTINGS = DATA / "rngdle-parameters.json"
 TIERS = ("Trash", "Common", "Uncommon", "Rare", "Epic", "Anomaly", "Mythic")
 DEFAULT_TIERS = frozenset({"Anomaly", "Mythic"})
+BROWSER_COUNTS = range(1, 7 if WINDOWS else 3)
+DEFAULT_BROWSER_COUNT = 4 if WINDOWS else 2
 
 
 def read_settings():
@@ -34,6 +36,15 @@ def screenshot_tiers():
     if isinstance(selected, list) and all(isinstance(value, str) for value in selected):
         return frozenset(tier for tier in TIERS if tier in selected)
     return DEFAULT_TIERS
+
+
+def browser_count():
+    count = read_settings().get("browser_count")
+    return count if type(count) is int and count in BROWSER_COUNTS else DEFAULT_BROWSER_COUNT
+
+
+def gpu_acceleration_enabled():
+    return WINDOWS and read_settings().get("gpu_acceleration", True) is True
 
 
 def save_screenshot_tiers(selected):

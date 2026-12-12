@@ -6,4 +6,19 @@ python_bin=${RNGDLE_PYTHON:-python3}
 if [ -z "${RNGDLE_PYTHON:-}" ] && [ -x "$repo_dir/.venv/bin/python" ]; then
     python_bin="$repo_dir/.venv/bin/python"
 fi
+
+if [ "${RNGDLE_RESOURCE_LIMITS:-on}" != off ]; then
+    if [ ! -f /sys/fs/cgroup/cgroup.controllers ] ||
+       ! command -v systemd-run >/dev/null 2>&1 ||
+       ! systemctl --user show-environment >/dev/null 2>&1; then
+        printf '%s\n' 'The Linux resource limits require cgroup v2 and a running systemd user session.' >&2
+        exit 1
+    fi
+    cpu_quota=$(($(getconf _NPROCESSORS_ONLN) * 50))
+    exec systemd-run --user --scope --quiet --collect \
+        --property="CPUQuota=${cpu_quota}%" --property=CPUQuotaPeriodSec=25ms \
+        --property=MemoryHigh=4500000000 --property=MemoryMax=5000000000 \
+        --property=MemorySwapMax=0 -- \
+        "$python_bin" -B "$repo_dir/RNGdle-Roller-Windows-x64/rngdle-app.py" "$@"
+fi
 exec "$python_bin" -B "$repo_dir/RNGdle-Roller-Windows-x64/rngdle-app.py" "$@"

@@ -33,8 +33,8 @@ from rngdle_notifications import CaptureNotifications
 from rngdle_scores import LEADERBOARD_SIZE, STAMP_FORMAT, screenshot_score
 from rngdle_widgets import CaptureListModel, CapturePreview, CaptureTile, InstrumentPanel, PageBar
 from rngdle_settings import (
-    APP_FOLDER, DATA, DEFAULT_TIERS, SCREENSHOTS, TIERS, WINDOWS,
-    read_settings, save_settings, save_screenshot_tiers, screenshot_tiers,
+    APP_FOLDER, BROWSER_COUNTS, DATA, DEFAULT_TIERS, SCREENSHOTS, TIERS, WINDOWS,
+    browser_count, gpu_acceleration_enabled, read_settings, save_settings, save_screenshot_tiers, screenshot_tiers,
 )
 
 ICON = APP_FOLDER / "rngdle-icon.png"
@@ -745,6 +745,27 @@ class RollerWindow(QWidget):
         layout = QVBoxLayout(panel)
         layout.setContentsMargins(0, 0, 0, 0)
         layout.setSpacing(12)
+        browser_card, browser_layout = card(margin=18)
+        browser_row = QHBoxLayout()
+        browser_label = label("Parallel browsers", "heading")
+        self.browser_count_box = QComboBox()
+        for count in BROWSER_COUNTS:
+            self.browser_count_box.addItem(str(count), count)
+        self.browser_count_box.setCurrentIndex(self.browser_count_box.findData(browser_count()))
+        self.browser_count_box.currentIndexChanged.connect(self.save_browser_count)
+        browser_label.setBuddy(self.browser_count_box)
+        browser_row.addWidget(browser_label)
+        browser_row.addStretch()
+        browser_row.addWidget(self.browser_count_box)
+        browser_layout.addLayout(browser_row)
+        if WINDOWS:
+            self.gpu_acceleration_box = QCheckBox("Prefer GPU acceleration")
+            self.gpu_acceleration_box.setChecked(gpu_acceleration_enabled())
+            self.gpu_acceleration_box.toggled.connect(self.save_gpu_acceleration)
+            browser_layout.addWidget(self.gpu_acceleration_box)
+        browser_layout.addWidget(label("Changes apply the next time you start rolling.", "muted"))
+        layout.addWidget(browser_card)
+
         capture_card, capture_layout = card(margin=18)
         capture_layout.addWidget(label("Screenshot tiers", "heading"))
         capture_layout.addWidget(label("Save a screenshot when a roll lands in a selected tier.", "muted"))
@@ -816,6 +837,24 @@ class RollerWindow(QWidget):
             self.show_error("Could not save notification preferences.", str(error))
         else:
             self.notifications_enabled = enabled
+
+    def save_browser_count(self, index):
+        try:
+            save_settings(browser_count=self.browser_count_box.itemData(index))
+        except OSError as error:
+            self.browser_count_box.blockSignals(True)
+            self.browser_count_box.setCurrentIndex(self.browser_count_box.findData(browser_count()))
+            self.browser_count_box.blockSignals(False)
+            self.show_error("Could not save the browser count.", str(error))
+
+    def save_gpu_acceleration(self, enabled):
+        try:
+            save_settings(gpu_acceleration=enabled)
+        except OSError as error:
+            self.gpu_acceleration_box.blockSignals(True)
+            self.gpu_acceleration_box.setChecked(gpu_acceleration_enabled())
+            self.gpu_acceleration_box.blockSignals(False)
+            self.show_error("Could not save the GPU preference.", str(error))
 
     def set_state(self, state):
         self.state = state

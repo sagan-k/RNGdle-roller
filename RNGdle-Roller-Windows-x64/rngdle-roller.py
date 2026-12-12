@@ -6,9 +6,12 @@ import re
 import sqlite3
 import subprocess
 import sys
-from datetime import datetime, timezone
+from contextlib import AsyncExitStack
+from datetime import datetime, timedelta, timezone
+from functools import partial
 from pathlib import Path
 from threading import Event
+from time import monotonic
 
 from playwright.async_api import Browser, BrowserContext, Error, Page, async_playwright
 
@@ -16,7 +19,7 @@ sys.dont_write_bytecode = True
 from rngdle_asset_cache import AssetCache
 from rngdle_lifetime import record_mythics
 from rngdle_scores import RARITY_TEXT, STAMP_FORMAT, RollResult, embed_score
-from rngdle_settings import SCREENSHOTS, TIERS, WINDOWS, screenshot_tiers
+from rngdle_settings import SCREENSHOTS, TIERS, WINDOWS, browser_count, gpu_acceleration_enabled, screenshot_tiers
 
 ORIGIN = "https://www.rngdle.com"
 SITE = f"{ORIGIN}/"
@@ -26,7 +29,14 @@ GUEST_RESULT_KEY = "rngdle_guest_roll_data"
 
 WARM_PAGES = 3
 CAPTURE_SLOTS = 2
+ROLL_VIEWPORT = {"width": 1280, "height": 640}
+CAPTURE_VIEWPORT = {"width": 1280, "height": 900}
 GENERATE_LABEL = "Generate a new number"
+EARLY_MISS_LIMIT = 2
+EARLY_RETRY_SECONDS = 60
+RENDERER_CHECK_SECONDS = 2
+RENDERER_LIMIT = 24 if WINDOWS else 14
+_last_result_time = datetime.min.replace(tzinfo=timezone.utc)
 
 RESULT_READER = r"""([key, tiers, rarities, visible]) => {
     let roll;
@@ -36,6 +46,7 @@ RESULT_READER = r"""([key, tiers, rarities, visible]) => {
         return false;
     }
     if (!Number.isInteger(roll?.number) || roll.number < 0 || roll.number > 9999999) return false;
+    if (!Number.isInteger(roll.totalScore) || roll.totalScore < 0) return false;
     if (visible) {
         const digits = document.querySelector('main div.font-roll.tabular-nums');
         const number = digits?.textContent.replace(/\s/g, '') ?? '';
@@ -63,7 +74,8 @@ EARLY_RESULT = """
     const read = ({reader});
     const finish = result => {
         observer.disconnect();
-        clearTimeout(timer);
+        clearInterval(storagePoll);
+        clearTimeout(deadline);
         resolve(result || null);
     };
     const check = () => {
@@ -72,7 +84,20 @@ EARLY_RESULT = """
     };
     const observer = new MutationObserver(check);
     observer.observe(document.documentElement, { childList: true, subtree: true, characterData: true });
-    const timer = setTimeout(() => finish(read([key, tiers, rarities, false])), timeout);
+    // A same-tab storage write does not trigger a DOM mutation or a storage event.
+    let lastStored = null;
+    const storagePoll = setInterval(() => {
+        let stored;
+        try {
+            stored = localStorage.getItem(key);
+        } catch {
+            return;
+        }
+        if (stored === lastStored) return;
+        lastStored = stored;
+        check();
+    }, 40);
+    const deadline = setTimeout(() => finish(read([key, tiers, rarities, false])), timeout);
     check();
 })
 """.replace("{reader}", RESULT_READER)
@@ -115,10 +140,13 @@ async def open_rngdle(page: Page, *, reload: bool = False) -> None:
 
 
 def result_from_data(result) -> RollResult:
+    global _last_result_time
     if type(result.get("score")) is not int or result["score"] < 0:
         raise RuntimeError("RNGdle did not return a valid EP score for this roll.")
+    # Both workers share the timestamp keys used by capture names and the Mythic ledger.
+    _last_result_time = max(datetime.now(timezone.utc), _last_result_time + timedelta(microseconds=1))
     return RollResult(result["tier"].title(), result["number"], result["rarity"], result["score"],
-                      datetime.now(timezone.utc).strftime(STAMP_FORMAT))
+                      _last_result_time.strftime(STAMP_FORMAT))
 
 
 async def read_revealed_result(page: Page) -> RollResult:
@@ -168,7 +196,9 @@ async def prepare_page(page: Page) -> None:
 
 
 async def warm_page(browser: Browser, fallback_cache: AssetCache | None = None) -> tuple[BrowserContext, Page, bool]:
-    creation = asyncio.create_task(browser.new_context(locale="en-US", viewport={"width": 1280, "height": 900}))
+    creation = asyncio.create_task(
+        browser.new_context(locale="en-US", viewport=ROLL_VIEWPORT, reduced_motion="reduce")
+    )
     try:
         context = await asyncio.shield(creation)
     except asyncio.CancelledError:
@@ -233,6 +263,8 @@ async def discard_warm_pages(browser: Browser, pending):
 
 async def save_capture(browser, context, page, result, restored, on_capture, on_capture_error):
     try:
+        await page.set_viewport_size(CAPTURE_VIEWPORT)
+        await page.emulate_media(reduced_motion="no-preference")
         if not restored:
             await open_rngdle(page, reload=True)
             revealed = await read_revealed_result(page)
@@ -272,19 +304,90 @@ async def roll_until_stop(page, early, stopping):
             await asyncio.gather(active, return_exceptions=True)
 
 
-async def run_browser(browser, stop, on_capture, on_roll, on_retry, on_ready,
+async def launch_browser(chromium, *, use_gpu):
+    args = ["--enable-gpu"] if use_gpu else []
+    if not WINDOWS:
+        args = ["--disable-gpu"]
+    return await chromium.launch(
+        channel="msedge" if WINDOWS else "chromium",
+        headless=True,
+        args=args,
+    )
+
+
+async def prepare_replacement(launch, browser, stop):
+    session = await browser.new_browser_cdp_session()
+    try:
+        processes = await session.send("SystemInfo.getProcessInfo")
+    finally:
+        await session.detach()
+    renderers = sum(process["type"] == "renderer" for process in processes["processInfo"])
+    if renderers < RENDERER_LIMIT or stop.is_set():
+        return None
+
+    replacement = await launch()
+    try:
+        if not stop.is_set():
+            return replacement, await warm_page(replacement)
+    except BaseException:
+        await replacement.close()
+        raise
+    await replacement.close()
+    return None
+
+
+async def retire_browser(browser, ahead, retiring, captures):
+    try:
+        try:
+            await discard_warm_pages(browser, ahead)
+        finally:
+            pending = [task for task, owner in captures.items() if owner is browser]
+            if retiring is not None:
+                pending.append(retiring)
+            if pending:
+                await asyncio.wait(pending)
+            if retiring is not None:
+                retiring.result()
+    finally:
+        if browser.is_connected():
+            await browser.close()
+
+
+async def run_browser(launch, browser, stop, captures, on_capture, on_roll, on_retry,
                       on_capture_error, on_lifetime, on_lifetime_error):
     assets = AssetCache()
     ahead = {}
-    captures = set()
     retiring = None
     stopping = asyncio.create_task(wait_for_stop(stop))
     retry_delay = 2
     early_misses = 0
+    early_retry_at = 0.0
+    next_check = monotonic() + RENDERER_CHECK_SECONDS
+    replacement = None
+    retired_browser = None
     try:
-        if on_ready and not stop.is_set():
-            on_ready()
         while not stop.is_set():
+            if retired_browser is not None and retired_browser.done():
+                retired_browser.result()
+                retired_browser = None
+            if replacement is not None and replacement.done():
+                try:
+                    prepared = replacement.result()
+                except (Error, RuntimeError, AssertionError):
+                    prepared = None
+                replacement = None
+                if prepared is not None:
+                    # Keep the current worker rolling until its replacement has a ready page.
+                    retired_browser = asyncio.create_task(retire_browser(browser, ahead, retiring, captures))
+                    browser, ready_page = prepared
+                    ready = asyncio.get_running_loop().create_future()
+                    ready.set_result(ready_page)
+                    ahead = {ready: ready_page[0]}
+                    retiring = None
+                next_check = monotonic() + RENDERER_CHECK_SECONDS
+            if replacement is None and retired_browser is None and monotonic() >= next_check:
+                replacement = asyncio.create_task(prepare_replacement(launch, browser, stop))
+
             if not ahead:
                 ahead[asyncio.create_task(warm_page(browser))] = None
             done, _ = await asyncio.wait((*ahead, stopping), return_when=asyncio.FIRST_COMPLETED)
@@ -301,11 +404,15 @@ async def run_browser(browser, stop, on_capture, on_roll, on_retry, on_ready,
                 target = WARM_PAGES - 1 if reusable else WARM_PAGES
                 while len(ahead) < target:
                     ahead[asyncio.create_task(warm_page(browser))] = None
-                completed = await roll_until_stop(page, early_misses < 2, stopping)
+                try_early = monotonic() >= early_retry_at
+                completed = await roll_until_stop(page, try_early, stopping)
                 if completed is None:
                     break
                 result, restored = completed
-                early_misses = early_misses + 1 if restored else 0
+                if try_early:
+                    early_misses = early_misses + 1 if restored else 0
+                    if early_misses >= EARLY_MISS_LIMIT:
+                        early_retry_at = monotonic() + EARLY_RETRY_SECONDS
             except (Error, RuntimeError, AssertionError) as error:
                 if not browser.is_connected():
                     raise
@@ -336,15 +443,15 @@ async def run_browser(browser, stop, on_capture, on_roll, on_retry, on_ready,
                           f"· {result.score:,} EP", flush=True)
 
                 if result.tier in screenshot_tiers():
-                    finished = {task for task in captures if task.done()}
-                    if len(captures) == CAPTURE_SLOTS and not finished:
+                    while len(captures) >= CAPTURE_SLOTS:
                         finished, _ = await asyncio.wait(captures, return_when=asyncio.FIRST_COMPLETED)
-                    captures.difference_update(finished)
-                    for task in finished:
-                        task.result()
-                    captures.add(asyncio.create_task(
+                        for task in finished:
+                            captures.pop(task, None)
+                            task.result()
+                    task = asyncio.create_task(
                         save_capture(browser, context, page, result, restored, on_capture, on_capture_error)
-                    ))
+                    )
+                    captures[task] = browser
                     context = None
                 elif reusable and not stop.is_set():
                     ahead[asyncio.create_task(recycle_page(browser, context, page, assets))] = context
@@ -365,33 +472,57 @@ async def run_browser(browser, stop, on_capture, on_roll, on_retry, on_ready,
     finally:
         stopping.cancel()
         try:
-            await discard_warm_pages(browser, ahead)
+            await retire_browser(browser, ahead, retiring, captures)
         finally:
             await asyncio.gather(stopping, return_exceptions=True)
-            cleanup = captures if retiring is None else captures | {retiring}
-            if cleanup:
-                await asyncio.wait(cleanup)
-                for task in cleanup:
-                    task.result()
+            try:
+                if replacement is not None:
+                    outcome = (await asyncio.gather(replacement, return_exceptions=True))[0]
+                    if isinstance(outcome, tuple):
+                        unused_browser, _ = outcome
+                        await unused_browser.close()
+            finally:
+                if retired_browser is not None:
+                    await retired_browser
 
 
 async def run_roller(stop, on_capture, on_roll, on_retry, on_ready,
                      on_capture_error, on_lifetime, on_lifetime_error):
-    async with async_playwright() as playwright:
+    worker_count = browser_count()
+    use_gpu = gpu_acceleration_enabled()
+    async with async_playwright() as playwright, AsyncExitStack() as stack:
+        launch = partial(launch_browser, playwright.chromium, use_gpu=use_gpu)
+        browsers = []
         try:
-            browser = await playwright.chromium.launch(
-                channel="msedge" if WINDOWS else "chromium", headless=True
-            )
+            for _ in range(worker_count):
+                if stop.is_set():
+                    return
+                browser = await launch()
+                stack.push_async_callback(browser.close)
+                browsers.append(browser)
         except Error as error:
             setup = ("Install or repair Microsoft Edge." if WINDOWS else
                      "Run `python -m playwright install chromium` using the app's Python.")
             raise RuntimeError(f"Could not start the browser. {setup}\n{error}") from error
+        if stop.is_set():
+            return
+        if on_ready:
+            on_ready()
+        captures = {}
+        workers = [
+            asyncio.create_task(run_browser(launch, browser, stop, captures, on_capture, on_roll, on_retry,
+                                            on_capture_error, on_lifetime, on_lifetime_error))
+            for browser in browsers
+        ]
         try:
-            await run_browser(browser, stop, on_capture, on_roll, on_retry, on_ready,
-                              on_capture_error, on_lifetime, on_lifetime_error)
+            await asyncio.gather(*workers)
         finally:
-            if browser.is_connected():
-                await browser.close()
+            stop.set()
+            await asyncio.gather(*workers, return_exceptions=True)
+            if captures:
+                await asyncio.wait(captures)
+                for task in captures:
+                    task.result()
 
 
 def main(stop: Event | None = None, on_capture=None, *, on_roll=None, on_retry=None,
