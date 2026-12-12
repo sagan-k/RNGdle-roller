@@ -15,7 +15,7 @@ RNGdle Roller runs the web game in a hidden browser and saves screenshots for th
 
 ## Windows
 
-Extract the full distribution and open **RNGdle Roller.exe** in the `RNGdle-Roller-Windows-x64` folder. Windows 10 or 11 x64 and Microsoft Edge are required. Python, Qt and Playwright come in the folder. Screenshots and preferences live under `%LOCALAPPDATA%\RNGdle Roller`.
+Extract the full distribution and open **RNGdle Roller.exe** in the `RNGdle-Roller-Windows-x64` folder. The app prefers Chromium Headless Shell. Install it from that folder with `.\python\python.exe -m playwright install --only-shell chromium`. Microsoft Edge is the fallback, including when the shell cannot provide hardware rendering and GPU acceleration is preferred. Python, Qt and Playwright come in the folder. Screenshots and preferences live under `%LOCALAPPDATA%\RNGdle Roller`.
 
 ## Linux
 
@@ -24,10 +24,12 @@ From the project folder, set up Python and Playwright's Chromium once.
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install PySide6 playwright
-.venv/bin/python -m playwright install chromium
+.venv/bin/python -m playwright install --only-shell chromium
 ./rngdle-roller
 ```
 
 The launcher uses the project's `.venv` if present. You can also set `RNGDLE_PYTHON` to a Python interpreter with both packages installed. New Linux installs save data to `${XDG_DATA_HOME:-~/.local/share}/rngdle-roller`. Set `RNGDLE_DATA_DIR` to an existing data folder to keep using its screenshots and preferences.
+
+The app uses Chromium Headless Shell when available and can also run with Playwright's full Chromium build.
 
 The Linux launcher uses the systemd user session and cgroup v2 to limit the whole app to 50% of online CPU capacity and 5 GB of memory. It starts reclaiming memory at 4.5 GB and disables swap for the app. Throughput depends on how much work fits inside those limits. To run without those resource limits on a system without a systemd user session, set `RNGDLE_RESOURCE_LIMITS=off`.

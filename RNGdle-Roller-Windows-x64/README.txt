@@ -25,7 +25,11 @@ for a larger in-app viewer.
 
 Requirements
 
-64-bit Windows 10 or 11, Microsoft Edge installed, and an internet connection.
+64-bit Windows 10 or 11 and an internet connection. The app prefers Chromium
+Headless Shell. Install it from the app folder with:
+  .\python\python.exe -m playwright install --only-shell chromium
+Microsoft Edge is the fallback if the shell is unavailable or cannot provide
+hardware rendering when GPU acceleration is preferred.
 Python, Qt, and Playwright are bundled. Keep the EXE with the other files.
 
 The browsers stay hidden. Screenshots are saved as PNGs, with Anomaly and

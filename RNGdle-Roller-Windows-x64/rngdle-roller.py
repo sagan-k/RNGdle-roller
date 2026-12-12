@@ -8,7 +8,6 @@ import subprocess
 import sys
 from contextlib import AsyncExitStack
 from datetime import datetime, timedelta, timezone
-from functools import partial
 from pathlib import Path
 from threading import Event
 from time import monotonic
@@ -304,35 +303,91 @@ async def roll_until_stop(page, early, stopping):
             await asyncio.gather(active, return_exceptions=True)
 
 
-async def launch_browser(chromium, *, use_gpu):
-    args = ["--enable-gpu"] if use_gpu else []
-    if not WINDOWS:
-        args = ["--disable-gpu"]
-    return await chromium.launch(
-        channel="msedge" if WINDOWS else "chromium",
-        headless=True,
-        args=args,
+async def launch_headless_shell(chromium, args, *, check_gpu):
+    try:
+        shell = await chromium.launch(headless=True, args=args)
+    except Error:
+        return None
+    try:
+        if not check_gpu or await has_hardware_renderer(shell):
+            return shell
+    except Error:
+        pass
+    except BaseException:
+        await shell.close()
+        raise
+    await shell.close()
+    return None
+
+
+async def has_hardware_renderer(browser):
+    session = await browser.new_browser_cdp_session()
+    try:
+        gpu = (await session.send("SystemInfo.getInfo"))["gpu"]
+    finally:
+        await session.detach()
+    renderer = gpu.get("auxAttributes", {}).get("glRenderer", "").lower()
+    compositing = gpu.get("featureStatus", {}).get("gpu_compositing", "")
+    software_renderers = ("swiftshader", "software", "basic render driver", "llvmpipe")
+    return compositing.startswith("enabled") and bool(renderer) and not any(
+        name in renderer for name in software_renderers
     )
 
 
-async def prepare_replacement(launch, browser, stop):
+async def browser_processes(browser):
     session = await browser.new_browser_cdp_session()
     try:
-        processes = await session.send("SystemInfo.getProcessInfo")
+        return (await session.send("SystemInfo.getProcessInfo"))["processInfo"]
     finally:
         await session.detach()
-    renderers = sum(process["type"] == "renderer" for process in processes["processInfo"])
+
+
+async def lower_browser_priority(browser):
+    import ctypes
+    from ctypes import wintypes
+
+    try:
+        processes = await browser_processes(browser)
+    except Error:
+        return
+    kernel = ctypes.WinDLL("kernel32")
+    kernel.OpenProcess.argtypes = (wintypes.DWORD, wintypes.BOOL, wintypes.DWORD)
+    kernel.OpenProcess.restype = wintypes.HANDLE
+    kernel.SetPriorityClass.argtypes = (wintypes.HANDLE, wintypes.DWORD)
+    kernel.CloseHandle.argtypes = (wintypes.HANDLE,)
+    process_set_information = 0x0200
+    below_normal_priority_class = 0x4000
+    for process in processes:
+        handle = kernel.OpenProcess(process_set_information, False, process["id"])
+        if handle:
+            try:
+                kernel.SetPriorityClass(handle, below_normal_priority_class)
+            finally:
+                kernel.CloseHandle(handle)
+
+
+async def prepare_in_slot(slots, prepare, *args):
+    async with slots:
+        return await prepare(*args)
+
+
+async def prepare_replacement(launch, browser, stop, replacement_slot, page_slots):
+    processes = await browser_processes(browser)
+    renderers = sum(process["type"] == "renderer" for process in processes)
     if renderers < RENDERER_LIMIT or stop.is_set():
         return None
 
-    replacement = await launch()
-    try:
-        if not stop.is_set():
-            return replacement, await warm_page(replacement)
-    except BaseException:
+    async with replacement_slot:
+        if stop.is_set():
+            return None
+        replacement = await launch()
+        try:
+            if not stop.is_set():
+                return replacement, await prepare_in_slot(page_slots, warm_page, replacement)
+        except BaseException:
+            await replacement.close()
+            raise
         await replacement.close()
-        raise
-    await replacement.close()
     return None
 
 
@@ -353,7 +408,7 @@ async def retire_browser(browser, ahead, retiring, captures):
             await browser.close()
 
 
-async def run_browser(launch, browser, stop, captures, on_capture, on_roll, on_retry,
+async def run_browser(launch, browser, stop, captures, replacement_slot, page_slots, on_capture, on_roll, on_retry,
                       on_capture_error, on_lifetime, on_lifetime_error):
     assets = AssetCache()
     ahead = {}
@@ -386,10 +441,10 @@ async def run_browser(launch, browser, stop, captures, on_capture, on_roll, on_r
                     retiring = None
                 next_check = monotonic() + RENDERER_CHECK_SECONDS
             if replacement is None and retired_browser is None and monotonic() >= next_check:
-                replacement = asyncio.create_task(prepare_replacement(launch, browser, stop))
+                replacement = asyncio.create_task(prepare_replacement(launch, browser, stop, replacement_slot, page_slots))
 
             if not ahead:
-                ahead[asyncio.create_task(warm_page(browser))] = None
+                ahead[asyncio.create_task(prepare_in_slot(page_slots, warm_page, browser))] = None
             done, _ = await asyncio.wait((*ahead, stopping), return_when=asyncio.FIRST_COMPLETED)
             if stopping in done:
                 break
@@ -403,7 +458,7 @@ async def run_browser(launch, browser, stop, captures, on_capture, on_roll, on_r
                     break
                 target = WARM_PAGES - 1 if reusable else WARM_PAGES
                 while len(ahead) < target:
-                    ahead[asyncio.create_task(warm_page(browser))] = None
+                    ahead[asyncio.create_task(prepare_in_slot(page_slots, warm_page, browser))] = None
                 try_early = monotonic() >= early_retry_at
                 completed = await roll_until_stop(page, try_early, stopping)
                 if completed is None:
@@ -454,7 +509,8 @@ async def run_browser(launch, browser, stop, captures, on_capture, on_roll, on_r
                     captures[task] = browser
                     context = None
                 elif reusable and not stop.is_set():
-                    ahead[asyncio.create_task(recycle_page(browser, context, page, assets))] = context
+                    rollover = asyncio.create_task(prepare_in_slot(page_slots, recycle_page, browser, context, page, assets))
+                    ahead[rollover] = context
                     context = None
                 else:
                     if retiring is not None:
@@ -462,7 +518,7 @@ async def run_browser(launch, browser, stop, captures, on_capture, on_roll, on_r
                     retiring = asyncio.create_task(close_context(browser, context))
                     context = None
                 if len(ahead) < WARM_PAGES and not stop.is_set():
-                    ahead[asyncio.create_task(warm_page(browser))] = None
+                    ahead[asyncio.create_task(prepare_in_slot(page_slots, warm_page, browser))] = None
             finally:
                 if context is not None:
                     await close_context(browser, context)
@@ -490,8 +546,33 @@ async def run_roller(stop, on_capture, on_roll, on_retry, on_ready,
                      on_capture_error, on_lifetime, on_lifetime_error):
     worker_count = browser_count()
     use_gpu = gpu_acceleration_enabled()
+    desktop_background = WINDOWS and worker_count >= 4
+    page_slots = asyncio.Semaphore(worker_count if desktop_background else worker_count * (WARM_PAGES + 1))
+    replacement_slot = asyncio.Lock()
+    args = ["--enable-gpu"] if use_gpu else []
+    if not WINDOWS:
+        args = ["--disable-gpu"]
     async with async_playwright() as playwright, AsyncExitStack() as stack:
-        launch = partial(launch_browser, playwright.chromium, use_gpu=use_gpu)
+        use_shell = True
+
+        async def launch():
+            nonlocal use_shell
+            browser = None
+            if use_shell:
+                browser = await launch_headless_shell(playwright.chromium, args, check_gpu=WINDOWS and use_gpu)
+                use_shell = browser is not None
+            if browser is None:
+                browser = await playwright.chromium.launch(
+                    channel="msedge" if WINDOWS else "chromium", headless=True, args=args,
+                )
+            if desktop_background:
+                try:
+                    await lower_browser_priority(browser)
+                except BaseException:
+                    await browser.close()
+                    raise
+            return browser
+
         browsers = []
         try:
             for _ in range(worker_count):
@@ -501,8 +582,9 @@ async def run_roller(stop, on_capture, on_roll, on_retry, on_ready,
                 stack.push_async_callback(browser.close)
                 browsers.append(browser)
         except Error as error:
-            setup = ("Install or repair Microsoft Edge." if WINDOWS else
-                     "Run `python -m playwright install chromium` using the app's Python.")
+            setup = ("Run `.\\python\\python.exe -m playwright install --only-shell chromium` "
+                     "from the app folder, or install Microsoft Edge." if WINDOWS else
+                     "Run `python -m playwright install --only-shell chromium` using the app's Python.")
             raise RuntimeError(f"Could not start the browser. {setup}\n{error}") from error
         if stop.is_set():
             return
@@ -510,8 +592,10 @@ async def run_roller(stop, on_capture, on_roll, on_retry, on_ready,
             on_ready()
         captures = {}
         workers = [
-            asyncio.create_task(run_browser(launch, browser, stop, captures, on_capture, on_roll, on_retry,
-                                            on_capture_error, on_lifetime, on_lifetime_error))
+            asyncio.create_task(run_browser(
+                launch, browser, stop, captures, replacement_slot, page_slots, on_capture, on_roll, on_retry,
+                on_capture_error, on_lifetime, on_lifetime_error,
+            ))
             for browser in browsers
         ]
         try:
